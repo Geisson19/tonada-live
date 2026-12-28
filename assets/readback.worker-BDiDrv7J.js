@@ -1,0 +1,1 @@
+{let e=null;self.onmessage=({data:t})=>{let{width:n,height:r}=t;if(!(e??=new OffscreenCanvas(n,r).getContext(`2d`,{willReadFrequently:!0})))return;e.drawImage(t,0,0),t.close();let{data:i}=e.getImageData(0,0,n,r);self.postMessage(i,{transfer:[i.buffer]})}}

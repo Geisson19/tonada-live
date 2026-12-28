@@ -1,0 +1,1 @@
+function e(e){for(;;){let t=e.next();if(t.done)return t.value}}function t(t,n){let r=null,i=null,a=t(()=>i);return{screen:n,poke:(e,t)=>r?.poke(e,t),prepare(e,t){i={ctx:e,f:{...t,dt:0}};let n=performance.now()+3;for(;!r&&performance.now()<n;){let e=a.next();e.done&&(r=e.value)}return i=null,r!==null},draw(t,n){(r??=e(a)).draw(t,n)}}}export{t as n,e as t};
